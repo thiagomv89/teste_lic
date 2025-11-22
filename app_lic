@@ -1,0 +1,8 @@
+cd /Users/thiagomello/.gemini/antigravity/scratch/licenciamento_ambiental
+
+git init
+git add .
+git commit -m "Sistema de Licenciamento Ambiental FUNAI"
+git branch -M main
+git remote add origin https://github.com/SEU-USUARIO/licenciamento-ambiental-funai.git
+git push -u origin main
